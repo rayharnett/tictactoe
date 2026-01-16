@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe - Play Against Computer</title>
+    <meta name="description" content="Play an engaging game of tic-tac-toe against a computer opponent">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Tic-Tac-Toe</h1>
+            <p class="subtitle">Challenge the Computer</p>
+        </header>
+
+        <main class="game-container">
+            <!-- Game Status -->
+            <div class="status-card" id="status">
+                <div class="status-icon">🎮</div>
+                <div class="status-text">Click "New Game" to start</div>
+            </div>
+
+            <!-- Game Board -->
+            <div class="board-wrapper">
+                <div class="board" id="board">
+                    <div class="cell" data-row="0" data-col="0"></div>
+                    <div class="cell" data-row="0" data-col="1"></div>
+                    <div class="cell" data-row="0" data-col="2"></div>
+                    <div class="cell" data-row="1" data-col="0"></div>
+                    <div class="cell" data-row="1" data-col="1"></div>
+                    <div class="cell" data-row="1" data-col="2"></div>
+                    <div class="cell" data-row="2" data-col="0"></div>
+                    <div class="cell" data-row="2" data-col="1"></div>
+                    <div class="cell" data-row="2" data-col="2"></div>
+                </div>
+            </div>
+
+            <!-- Control Buttons -->
+            <div class="controls">
+                <button class="btn btn-primary" id="new-game-btn">
+                    <span class="btn-icon">➕</span>
+                    <span>New Game</span>
+                </button>
+                <button class="btn btn-secondary" id="history-btn">
+                    <span class="btn-icon">📜</span>
+                    <span>View History</span>
+                </button>
+            </div>
+        </main>
+
+        <!-- History Modal -->
+        <div class="modal" id="history-modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Game History</h2>
+                    <button class="close-btn" id="close-modal">&times;</button>
+                </div>
+                <div class="modal-body" id="history-list">
+                    <!-- History items will be inserted here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
