@@ -13,8 +13,8 @@ A simple REST API for playing tic-tac-toe against a computer opponent, built wit
 
 ## Tech Stack
 
-- **Backend**: FastAPI 0.109.0, Python 3.x
-- **Server**: Uvicorn 0.27.0
+- **Backend**: FastAPI, Python 3.x
+- **Server**: Uvicorn
 - **Testing**: pytest, httpx
 - **Frontend**: Vanilla HTML/CSS/JavaScript
 - **Storage**: JSON file persistence
@@ -80,7 +80,6 @@ python run_tests.py
 
 Once the server is running, visit:
 - **Interactive API docs**: http://localhost:8000/docs
-- **Alternative docs**: http://localhost:8000/redoc
 
 ### Key Endpoints
 
